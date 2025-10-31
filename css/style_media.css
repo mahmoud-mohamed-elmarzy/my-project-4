@@ -1,0 +1,166 @@
+@media screen and (max-width: 750px) {
+  .title-latest span {
+    display: none;
+  }
+  .btn-card-parent {
+    width: 90%;
+  }
+  .title-page h2,.title-latest h2{
+font-size: 30px;
+  }
+  .SOMETHING h4,.SAYING h5{
+    font-size: 20px;
+  }
+}
+@media screen and (min-width: 750px) {
+  .parent-THEUX {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+  }
+  .THEUX:nth-child(1) {
+    width: 100%;
+  }
+  .THEUX:nth-child(2),
+  .THEUX:nth-child(3) {
+    width: 50%;
+  }
+}
+@media screen and (min-width: 1020px) {
+  .container {
+    width: 80%;
+  }
+  .brutal-text {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .text-brutal-child,
+  .brutal-img-parent {
+    width: 50%;
+  }
+  .text-brutal-child h1 {
+    font-size: 63px;
+  }
+  .text-brutal-child-child {
+    width: 95%;
+  }
+  .brutal-img {
+    width: 90%;
+    margin-left: auto;
+  }
+  .brutal-img-parent {
+    transform: rotate(2deg);
+    transition: 0.3s transform ease-in-out;
+  }
+
+  .bg-all .bg-child:nth-child(3).active {
+    display: block;
+    bottom: 15%;
+    left: 30%;
+  }
+
+  .latest-child {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+  }
+  .latest-child .cardes {
+    width: 60%;
+  }
+  .cardes .title-latest h2 {
+    font-size: 26px;
+  }
+  .btn-card-parent {
+    width: 70%;
+  }
+  .latest-child .trending-categories {
+    width: 35%;
+    position: sticky;
+    top: 0;
+  }
+  .card {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 15px;
+  }
+  .new-position {
+    width: 100%;
+  }
+
+  .cardes-authors {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-wrap: wrap;
+  }
+  .card-BRUTAL-parent {
+    width: 50%;
+    padding-inline: 10px;
+  }
+  .REBELLION-text {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+  }
+  .SOMETHING,
+  .parent-SAYING {
+    padding-inline: 40px;
+    width: 50%;
+  }
+
+  .parent-SAYING .SAYING {
+    width: 100%;
+  }
+  .THEUX:nth-child(1),
+  .THEUX:nth-child(2),
+  .THEUX:nth-child(3) {
+    width: 32%;
+  }
+  .THEUX:nth-child(1) P {
+    font-size: 18px;
+    line-height: 1.5;
+  }
+  .THEUX:nth-child(2) {
+    margin-inline: auto;
+    padding-left: 30px;
+  }
+  .RIGHTS {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .RIGHTS ul li a {
+    padding-inline: 20px;
+    text-align: center;
+  }
+}
+@media screen and (min-width: 1000px) and (max-width: 1200px) {
+  .RIGHTS ul,
+  .RIGHTS p {
+    width: 100%;
+    text-align: center;
+  }
+}
+@media screen and (min-width: 1200px) and (max-width: 1600px) {
+
+}
+@media screen and (min-width: 1250px) {
+  .icon-nav {
+    display: none;
+  }
+  .list-nav,
+  .btn-nav {
+    display: block;
+  }
+  .parent-icones .child-icones {
+    width: 25%;
+  }
+  .card-BRUTAL-parent {
+    width: 33%;
+  }
+}
